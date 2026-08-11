@@ -18,12 +18,12 @@
     "dexie-react-hooks": "^4.2.0",
     "jszip": "^3.10.1",
     "lucide-react": "^0.539.0",
-    "react": "^19.2.0",
+    "react": "^19.2.8",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.8.0"
   },
   "devDependencies": {
-    "@types/react": "^19.1.9",
+    "@types/react": "^19.2.18",
     "@types/react-dom": "^19.1.7",
     "@vitejs/plugin-react": "^5.0.0",
     "fake-indexeddb": "^6.0.1",
